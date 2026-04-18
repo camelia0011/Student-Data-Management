@@ -1,4 +1,4 @@
-# StudentBase — Frontend
+# StudentBase 
 
 React + Vite frontend for the CSV Student Data Management System.
 
