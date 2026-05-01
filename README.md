@@ -28,7 +28,7 @@ John,Doe,22
 ```
 
 ## Tech Stack
-React 19 · Vite · Lucide React · CSS Variables
+React 19 · Vite 
 
 ## Backend APIs Used
 | Method | Endpoint | Description |
